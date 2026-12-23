@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бочка — драм-машина</title>
+<meta name="claude:search" content="Драм-машина в браузере: восемь дорожек по шестнадцать шагов, четыре части, качание, фильтр и эхо. Звуки собираются на лету, без записей. Есть готовые ритмы, запись пальцами по площадкам, сохранение в WAV, видео и ссылка на ритм.">
+<meta name="description" content="Соберите бит пальцами: восемь дорожек, пять наборов звуков, девять готовых ритмов. Картинка пульсирует в такт.">
+<meta property="og:title" content="Бочка — драм-машина">
+<meta property="og:description" content="Соберите бит пальцами: восемь дорожек, пять наборов звуков, девять готовых ритмов. Картинка пульсирует в такт.">
+<meta name="theme-color" content="#17120e">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Rubik:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Круг ритма: касание центра пускает и останавливает, движение в стороны крутит фильтр"></canvas>
+<header class="top"><h1>Бочка</h1>
+<button type="button" class="ib" id="undo" data-icon="undo" aria-label="Отменить" disabled></button>
+<button type="button" class="ib" id="dice" data-icon="dice" aria-label="Случайный ритм"></button>
+<button type="button" class="ib" id="full" data-icon="eye" aria-label="Спрятать кнопки"></button></header>
+<p class="hint">Коснитесь круга, чтобы пустить ритм</p>
+<div class="gap"></div>
+<div class="tracks"></div>
+<div class="bar"><button type="button" class="ib" id="play" aria-label="Пуск"></button><div class="parts" role="group" aria-label="Части"><button type="button" aria-label="Часть A">A</button><button type="button" aria-label="Часть B">B</button><button type="button" aria-label="Часть C">C</button><button type="button" aria-label="Часть D">D</button></div><button type="button" class="ib" id="chain" data-icon="repeat" aria-label="Играть части по очереди"></button><button type="button" class="ib" id="rec" data-icon="circle" aria-label="Запись с площадок" aria-pressed="false"></button></div>
+</main>
+<aside class="panel" aria-label="Настройки"></aside>
+<script type="module" src="app.js"></script>
+</body>
+</html>

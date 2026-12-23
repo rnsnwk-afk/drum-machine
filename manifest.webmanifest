@@ -1,0 +1,18 @@
+{
+  "name": "Бочка — драм-машина",
+  "short_name": "Бочка",
+  "description": "Соберите бит пальцами: восемь дорожек, пять наборов звуков, девять готовых ритмов. Картинка пульсирует в такт.",
+  "lang": "ru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#17120e",
+  "theme_color": "#17120e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
